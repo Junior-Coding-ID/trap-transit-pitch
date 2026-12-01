@@ -1,0 +1,1 @@
+Trap Transit: Drag 3 corridor tiles mid-chase to reroute the loot cart past heroes sealing exits - make them seal their own exit.
